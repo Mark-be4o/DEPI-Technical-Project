@@ -27,7 +27,8 @@ According to the project documentation, four source tables were used:
 | `Cleaning Query.pbix` | Power BI file containing the cleaning queries |
 | `Final P.pbix` | Final Power BI report |
 | `Project Charts.xlsx` | Chart workbook |
-| `Credit_Score_Analysis_Documentation.pdf` | Written project documentation |
+| `DOCUMENTATION.md` | Written project documentation (clean Markdown version) |
+| `Credit_Score_Analysis_Documentation.pdf` | Original PDF of the documentation; it contains some export artifacts, so prefer `DOCUMENTATION.md` |
 | `Credit-Score-Analysis-Project.pptx` | Presentation deck |
 | `TABLEAU_DASHBOARD_FINAL.pdf` | Export of the Tableau dashboard |
 
