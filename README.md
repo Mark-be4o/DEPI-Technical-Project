@@ -58,6 +58,10 @@ The documentation reports the following patterns; they are descriptive findings 
 
 Team 3, DEPI program. Mark Ayman was team leader and handled data cleaning, Power BI and the presentation. Other members: Rawan Mahmoud (Tableau and Power BI), Jana Ehab (Excel, analysis, Power BI), Filopater Hosny (Power BI dashboards).
 
+## License
+
+MIT, see [LICENSE](LICENSE).
+
 ## Author
 
 Mark Ayman · [GitHub](https://github.com/Mark-be4o)
